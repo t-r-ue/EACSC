@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Clock, MapPin, Send, Globe } from 'lucide-react';
+import { AtSign, CalendarClock, Building2, Send, Globe } from 'lucide-react';
 
 const ContactPage = ({ content }) => {
     if (!content) return null;
@@ -8,10 +8,20 @@ const ContactPage = ({ content }) => {
 
     return (
         <div style={{ backgroundColor: '#fff', minHeight: 'calc(100vh - 80px)' }}>
+            <style>{`
+                @media (max-width: 768px) {
+                    .contact-hero { padding: 6rem 1.5rem 4rem 1.5rem !important; }
+                    .contact-grid { grid-template-columns: 1fr !important; }
+                    .contact-col { padding: 3rem 1.5rem !important; border-right: none !important; border-bottom: 1px solid #111; }
+                    .contact-form-col { padding: 3rem 1.5rem !important; }
+                    .contact-form-row { grid-template-columns: 1fr !important; }
+                }
+            `}</style>
             <motion.section
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, ease: 'easeOut' }}
+                className="contact-hero"
                 style={{
                 padding: '8rem 4rem 6rem 4rem',
                 backgroundColor: '#111827',
@@ -40,13 +50,13 @@ const ContactPage = ({ content }) => {
                 gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
                 borderBottom: '1px solid #111'
             }}>
-                <div style={{ padding: '6rem 4rem', borderRight: '1px solid #111' }}>
+                <div className="contact-col" style={{ padding: '6rem 4rem', borderRight: '1px solid #111' }}>
                     <h2 style={{ fontSize: '1.8rem', fontWeight: 900, marginBottom: '4rem', letterSpacing: '-0.02em' }}>Inquiry Details</h2>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '4rem' }}>
                         <div style={{ display: 'flex', gap: '2rem' }}>
                             <div style={{ background: '#f3f4f6', padding: '1rem', borderRadius: '4px' }}>
-                                <Mail size={24} color="#EF4444" />
+                                <AtSign size={24} color="#EF4444" />
                             </div>
                             <div>
                                 <h3 style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', color: '#9CA3AF', marginBottom: '0.5rem' }}>Electronic Mail</h3>
@@ -57,7 +67,7 @@ const ContactPage = ({ content }) => {
 
                         <div style={{ display: 'flex', gap: '2rem' }}>
                             <div style={{ background: '#f3f4f6', padding: '1rem', borderRadius: '4px' }}>
-                                <Clock size={24} color="#EF4444" />
+                                <CalendarClock size={24} color="#EF4444" />
                             </div>
                             <div>
                                 <h3 style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', color: '#9CA3AF', marginBottom: '0.5rem' }}>Operating Hours</h3>
@@ -68,7 +78,7 @@ const ContactPage = ({ content }) => {
 
                         <div style={{ display: 'flex', gap: '2rem' }}>
                             <div style={{ background: '#f3f4f6', padding: '1rem', borderRadius: '4px' }}>
-                                <MapPin size={24} color="#EF4444" />
+                                <Building2 size={24} color="#EF4444" />
                             </div>
                             <div>
                                 <h3 style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', color: '#9CA3AF', marginBottom: '0.5rem' }}>Consortium Location</h3>
@@ -79,10 +89,10 @@ const ContactPage = ({ content }) => {
                     </div>
                 </div>
 
-                <div style={{ padding: '6rem 4rem' }}>
+                <div className="contact-form-col" style={{ padding: '6rem 4rem' }}>
                     <h2 style={{ fontSize: '1.8rem', fontWeight: 900, marginBottom: '3rem', letterSpacing: '-0.02em' }}>Send Transmission</h2>
                     <form style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
+                        <div className="contact-form-row" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
                             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                                 <label style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', color: '#111827' }}>Full Name</label>
                                 <input type="text" style={{ padding: '1rem', border: '1px solid #111', fontWeight: 600 }} />

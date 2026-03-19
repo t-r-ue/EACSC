@@ -39,7 +39,7 @@ export const siteContent = {
     partners: {
         badge: "Our Partners",
         title: "Regional Security Coalition",
-        description: "The EACSC is powered by the unified commitment of East African sovereign states, coordinating defense protocols and intelligence sharing for collective regional stability.",
+        description: "The EACSC is powered by the unified commitment of East African organizations, coordinating defense protocols and intelligence sharing for collective regional stability..",
         members: [
             { id: "RWA", name: "Rwanda", flag: "/flags/rwanda_waving.png" },
             { id: "KEN", name: "Kenya", flag: "/flags/kenya_waving.png" },

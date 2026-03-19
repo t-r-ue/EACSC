@@ -69,7 +69,7 @@ const Partners = ({ content }) => {
                             maxWidth: '450px',
                             fontWeight: 500
                         }}>
-                            {data.description || 'The EACSC is powered by the unified commitment of East African sovereign states, coordinating defense protocols and intelligence sharing for collective regional stability.'}
+                            {data.description || 'The EACSC is powered by the unified commitment of East African organizations, coordinating defense protocols and intelligence sharing for collective regional stability..'}
                         </p>
                     </div>
                 </div>

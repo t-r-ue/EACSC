@@ -9,13 +9,29 @@ const Footer = () => {
             padding: '5rem 4rem 3rem 4rem',
             color: '#111827'
         }}>
-            <div style={{
-                maxWidth: '1200px',
-                margin: '0 auto',
-                display: 'grid',
-                gridTemplateColumns: '1.5fr 1fr 1fr',
-                gap: '4rem'
-            }}>
+            <style>{`
+                .footer-grid {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    display: grid;
+                    grid-template-columns: 1.5fr 1fr 1fr;
+                    gap: 4rem;
+                }
+                @media (max-width: 768px) {
+                    .footer-grid {
+                        grid-template-columns: 1fr;
+                        gap: 2.5rem;
+                    }
+                    footer {
+                        padding: 3rem 1.5rem 2rem 1.5rem !important;
+                    }
+                    .footer-email {
+                        word-break: break-all;
+                    }
+                }
+            `}</style>
+
+            <div className="footer-grid">
                 {/* Column 1: Logo + Description */}
                 <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
@@ -61,7 +77,7 @@ const Footer = () => {
                         marginBottom: '1.5rem',
                         color: '#111827'
                     }}>Contact</h4>
-                    <a href="mailto:support@eastafricacybersecurity.org" style={{
+                    <a className="footer-email" href="mailto:support@eastafricacybersecurity.org" style={{
                         fontSize: '0.95rem',
                         color: '#6B7280',
                         textDecoration: 'none',

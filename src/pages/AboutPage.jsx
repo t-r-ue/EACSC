@@ -61,9 +61,20 @@ const ScrollReveal = ({ children, delay = 0 }) => {
 const AboutPage = () => {
     return (
         <div style={{ backgroundColor: '#fff' }}>
+            <style>{`
+                @media (max-width: 768px) {
+                    .about-section { padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+                    .about-hero { padding: 7rem 1.5rem 4rem 1.5rem !important; }
+                    .about-origin-col { min-width: 280px !important; }
+                    .about-origin-gap { gap: 2rem !important; }
+                    .about-states-grid { grid-template-columns: repeat(2, 1fr) !important; }
+                    .about-cta { padding: 5rem 1.5rem !important; }
+                }
+            `}</style>
             {/* ── Hero ── */}
             <motion.section
                 {...fadeUp}
+                className="about-hero"
                 style={{
                     padding: '10rem 4rem 6rem 4rem',
                     backgroundColor: '#111827',
@@ -93,10 +104,10 @@ const AboutPage = () => {
             </motion.section>
 
             {/* ── Origin Story ── */}
-            <section style={{ padding: '6rem 4rem', borderBottom: '1px solid #E5E7EB' }}>
-                <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', gap: '6rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
+            <section className="about-section" style={{ padding: '6rem 4rem', borderBottom: '1px solid #E5E7EB' }}>
+                <div className="about-origin-gap" style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', gap: '6rem', alignItems: 'flex-start', flexWrap: 'wrap' }}>
                     <ScrollReveal>
-                        <div style={{ flex: 1, minWidth: '320px' }}>
+                        <div className="about-origin-col" style={{ flex: 1, minWidth: '320px' }}>
                             <span style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.2em', color: '#EF4444', display: 'block', marginBottom: '1.5rem' }}>
                                 How it started
                             </span>
@@ -106,7 +117,7 @@ const AboutPage = () => {
                         </div>
                     </ScrollReveal>
                     <ScrollReveal delay={0.15}>
-                        <div style={{ flex: 1, minWidth: '320px', paddingTop: '1rem' }}>
+                        <div className="about-origin-col" style={{ flex: 1, minWidth: '320px', paddingTop: '1rem' }}>
                             <p style={{ fontSize: '1.05rem', color: '#4B5563', lineHeight: 1.8, fontWeight: 500, marginBottom: '1.5rem' }}>
                                 It started with a simple observation: an ambassador from an East African nation, struggling to understand what "cyber diplomacy" even meant for their country. Meanwhile, AI-generated misinformation was disrupting elections. Tanzania suffered the most. Uganda's response was to burn the whole book, shutting off the internet entirely.
                             </p>
@@ -122,7 +133,7 @@ const AboutPage = () => {
             </section>
 
             {/* ── Core Pillars ── */}
-            <section style={{ padding: '6rem 4rem', backgroundColor: '#F9FAFB', borderBottom: '1px solid #E5E7EB' }}>
+            <section className="about-section" style={{ padding: '6rem 4rem', backgroundColor: '#F9FAFB', borderBottom: '1px solid #E5E7EB' }}>
                 <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
                     <ScrollReveal>
                         <span style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.2em', color: '#EF4444', display: 'block', marginBottom: '1rem' }}>
@@ -157,7 +168,7 @@ const AboutPage = () => {
             </section>
 
             {/* ── Timeline ── */}
-            <section style={{ padding: '6rem 4rem', borderBottom: '1px solid #E5E7EB' }}>
+            <section className="about-section" style={{ padding: '6rem 4rem', borderBottom: '1px solid #E5E7EB' }}>
                 <div style={{ maxWidth: '900px', margin: '0 auto' }}>
                     <ScrollReveal>
                         <span style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.2em', color: '#EF4444', display: 'block', marginBottom: '1rem' }}>
@@ -207,7 +218,7 @@ const AboutPage = () => {
             </section>
 
             {/* ── Member States ── */}
-            <section style={{ padding: '6rem 4rem', backgroundColor: '#F9FAFB', borderBottom: '1px solid #E5E7EB' }}>
+            <section className="about-section" style={{ padding: '6rem 4rem', backgroundColor: '#F9FAFB', borderBottom: '1px solid #E5E7EB' }}>
                 <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
                     <ScrollReveal>
                         <span style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.2em', color: '#EF4444', display: 'block', marginBottom: '1rem' }}>
@@ -221,7 +232,7 @@ const AboutPage = () => {
                         </p>
                     </ScrollReveal>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.5rem' }}>
+                    <div className="about-states-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.5rem' }}>
                         {[
                             { name: 'Kenya', flag: 'https://flagcdn.com/w320/ke.png', role: 'Founding member · Hosting secretariat' },
                             { name: 'Uganda', flag: 'https://flagcdn.com/w320/ug.png', role: 'Founding member · Intelligence coordination' },
@@ -254,7 +265,7 @@ const AboutPage = () => {
             </section>
 
             {/* ── CTA ── */}
-            <section style={{
+            <section className="about-cta" style={{
                 padding: '8rem 4rem',
                 backgroundColor: '#111827',
                 color: '#fff',

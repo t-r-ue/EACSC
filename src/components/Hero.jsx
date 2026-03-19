@@ -22,7 +22,18 @@ const Hero = ({ content }) => {
             overflow: 'hidden',
             backgroundColor: '#fff'
         }}>
-            <div className="container" style={{
+            <style>{`
+                .hero-right { display: flex; }
+                .hero-bottom-secondary { display: flex; }
+                @media (max-width: 768px) {
+                    .hero-right { display: none !important; }
+                    .hero-bottom-secondary { display: none !important; }
+                    .hero-container { padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+                    .hero-bottom { padding: 0.75rem 1.5rem !important; }
+                    .hero-bottom-left { gap: 1rem !important; }
+                }
+            `}</style>
+            <div className="container hero-container" style={{
                 display: 'flex',
                 flex: 1,
                 paddingLeft: '4rem',
@@ -101,10 +112,9 @@ const Hero = ({ content }) => {
                 </div>
 
                 {/* Right Side: Backdrops */}
-                <div style={{
+                <div className="hero-right" style={{
                     flex: '1',
                     position: 'relative',
-                    display: 'flex',
                     justifyContent: 'center',
                     alignItems: 'center'
                 }}>
@@ -175,7 +185,7 @@ const Hero = ({ content }) => {
                 </div>
             </div>
 
-            <div style={{
+            <div className="hero-bottom" style={{
                 borderTop: '1px solid #111',
                 padding: '1rem 4rem',
                 display: 'flex',
@@ -185,12 +195,12 @@ const Hero = ({ content }) => {
                 zIndex: 50,
                 position: 'relative'
             }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '3rem' }}>
+                <div className="hero-bottom-left" style={{ display: 'flex', alignItems: 'center', gap: '3rem' }}>
                     <div style={{ padding: '0.4rem 0.8rem', background: '#000', color: '#fff', fontWeight: 900, borderRadius: '2px', fontSize: '1rem' }}>2026+</div>
                     <div style={{ fontWeight: 800, color: '#111827', textTransform: 'uppercase', letterSpacing: '0.05em', fontSize: '0.75rem' }}>Unified Regional Defense Hub</div>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
+                <div className="hero-bottom-secondary" style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
                     <span style={{ fontWeight: 700, fontSize: '0.7rem', color: '#6B7280', maxWidth: '350px', textAlign: 'right', display: 'block' }}>
                         Bridging Forensics & Diplomacy across Ethiopia, Somalia, and the EAC.
                     </span>
