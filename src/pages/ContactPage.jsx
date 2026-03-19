@@ -1,4 +1,5 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import { Mail, Clock, MapPin, Send, Globe } from 'lucide-react';
 
 const ContactPage = ({ content }) => {
@@ -7,7 +8,11 @@ const ContactPage = ({ content }) => {
 
     return (
         <div style={{ backgroundColor: '#fff', minHeight: 'calc(100vh - 80px)' }}>
-            <section style={{
+            <motion.section
+                initial={{ opacity: 0, y: 40 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, ease: 'easeOut' }}
+                style={{
                 padding: '8rem 4rem 6rem 4rem',
                 backgroundColor: '#111827',
                 color: '#fff',
@@ -24,9 +29,13 @@ const ContactPage = ({ content }) => {
                         For multi-state collaboration, technical inquiry, or regional standard alignment, our coordination team is available to support.
                     </p>
                 </div>
-            </section>
+            </motion.section>
 
-            <section style={{
+            <motion.section
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.3, ease: 'easeOut' }}
+                style={{
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
                 borderBottom: '1px solid #111'
@@ -112,7 +121,7 @@ const ContactPage = ({ content }) => {
                         </button>
                     </form>
                 </div>
-            </section>
+            </motion.section>
         </div>
     );
 };

@@ -44,7 +44,11 @@ const UpdatesPage = ({ content }) => {
 
     return (
         <div style={{ backgroundColor: '#fff', minHeight: 'calc(100vh - 80px)' }}>
-            <section style={{
+            <motion.section
+                initial={{ opacity: 0, y: 40 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, ease: 'easeOut' }}
+                style={{
                 padding: '8rem 4rem 6rem 4rem',
                 backgroundColor: '#111827',
                 color: '#fff',
@@ -61,9 +65,13 @@ const UpdatesPage = ({ content }) => {
                         Official archival resource for regional summits and infrastructure coordination efforts within the EACSC.
                     </p>
                 </div>
-            </section>
+            </motion.section>
 
-            <div style={{ display: 'flex', flexDirection: 'row', flexWrap: 'wrap' }}>
+            <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.3, ease: 'easeOut' }}
+                style={{ display: 'flex', flexDirection: 'row', flexWrap: 'wrap' }}>
                 <div style={{ flex: '1.5', minWidth: '400px', padding: '4rem', borderRight: '1px solid #f3f4f6' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '3.5rem' }}>
                         <h2 style={{ fontSize: '1.4rem', fontWeight: 900, borderBottom: '2px solid #EF4444', display: 'inline-block', letterSpacing: '-0.02em', margin: 0 }}>Intelligence Feed</h2>
@@ -136,7 +144,7 @@ const UpdatesPage = ({ content }) => {
                         </AnimatePresence>
                     </div>
                 </div>
-            </div>
+            </motion.div>
 
             <AnimatePresence>
                 {selectedMedia && (

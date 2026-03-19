@@ -11,54 +11,40 @@ export const siteContent = {
         title: "Strategic Consortium Trajectory",
         phases: [
             {
-                id: "Q1 2026",
-                title: "Consolidation",
-                items: [
-                    "Founding Member Formalization",
-                    "Digital Gateway Architecture",
-                    "Regional Baseline Compliance"
-                ]
+                id: "Q1",
+                title: "Consolidation & Support",
+                desc: "Formalizing founding member protocols and digital gateway architecture to ensure regional baseline compliance.",
+                items: ["Member Formalization", "Gateway Architecture", "Baseline Compliance"]
             },
             {
-                id: "Q2 2026",
-                title: "Official Summit",
-                items: [
-                    "Inaugural Launch Event",
-                    "Forensic Standard Calibration",
-                    "Leadership Integration"
-                ]
+                id: "Q2",
+                title: "Strategic Planning",
+                desc: "Coordinating the official summit and leadership integration to calibrate regional forensic standards.",
+                items: ["Launch Event", "Standard Calibration", "Leadership Integration"]
             },
             {
-                id: "Q3/Q4 2026",
-                title: "Regional Integration",
-                items: [
-                    "Member State Expansion Onboarding",
-                    "Regional Cyber Diplomacy Training",
-                    "Incident Response Live-Sync"
-                ]
+                id: "Q3",
+                title: "Regional Growth",
+                desc: "Scaling member onboarding and diplomatic training with live incident response synchronization.",
+                items: ["Expansion Onboarding", "Diplomacy Training", "Live-Sync Protocols"]
+            },
+            {
+                id: "Q4",
+                title: "Sovereign Autonomy",
+                desc: "Achieving full regional defense independence through advanced threat neutralization and standardized protocols.",
+                items: ["Infrastructure Audit", "Threat Neutralization", "Protocol Standards"]
             }
         ]
     },
-    capabilities: {
-        badge: "Core Capabilities",
-        title: "Regional Defense Through Operational Unity",
-        description: "The EACSC provides the technical framework for the region to respond to advanced threats with surgical precision and cross-border coordination.",
-        items: [
-            {
-                icon: "ShieldCheck",
-                title: "Automated Defense",
-                desc: "Unified threat intelligence feeds across all member states."
-            },
-            {
-                icon: "Database",
-                title: "Forensics Standard",
-                desc: "Standardized data preservation for judicial cybersecurity cases."
-            },
-            {
-                icon: "Landmark",
-                title: "Sovereign Policy",
-                desc: "Protecting regional data flow through multi-state legal alignment."
-            }
+    partners: {
+        badge: "Our Partners",
+        title: "Regional Security Coalition",
+        description: "The EACSC is powered by the unified commitment of East African sovereign states, coordinating defense protocols and intelligence sharing for collective regional stability.",
+        members: [
+            { id: "RWA", name: "Rwanda", flag: "/flags/rwanda_waving.png" },
+            { id: "KEN", name: "Kenya", flag: "/flags/kenya_waving.png" },
+            { id: "UGA", name: "Uganda", flag: "/flags/uganda_waving.png" },
+            { id: "TZA", name: "Tanzania", flag: "/flags/tanzania_waving.png" }
         ]
     },
     defense: {
@@ -86,7 +72,7 @@ export const siteContent = {
             title: "Consortium Infrastructure Live",
             desc: "Official rollout of the eastafricacyber.org digital infrastructure and secure communication channels.",
             type: "Infrastructure",
-            fullStory: "The East Africa Cyber Security Consortium (EACSC) has successfully deployed its regional coordination infrastructure. This milestone includes the activation of the central domain eastafricacyber.org and the implementation of multi-lateral secure communication protocols. Member states can now utilize the Registry & Inquiries hub for real-time intelligence sharing and technical coordination. The infrastructure is designed for high-availability defense and long-term regional stability.",
+            fullStory: "The East Africa Cyber Security Consortium (EACSC) has successfully deployed its regional coordination infrastructure. This milestone includes the activation of the central domain eastafricacyber.org and the implementation of multi-lateral secure communication protocols. Member states can now utilize the Registry & Inquiries hub for real-time intelligence sharing and technical coordination.",
             media: { type: 'image', url: '/logo.png' }
         },
         {
@@ -96,8 +82,8 @@ export const siteContent = {
             title: "Meeting Summary - Q1 Strategy",
             desc: "Alignment of funding and resource allocation for inaugural member states. Weekly meeting cadence confirmed.",
             type: "Diplomatic",
-            fullStory: "During the Q1 Strategic summit, regional representatives finalized the formalized leadership structure. The discussion centered on cyber diplomacy targets for 2026 and the expansion of defense protocols to include regional coordination hubs. A unified budget for forensic standards was approved, ensuring all member states have access to state-of-the-art incident response tools starting next quarter.",
-            media: { type: 'video', url: 'https://vimeo.com/xxxxx' }
+            fullStory: "During the Q1 Strategic summit, regional representatives finalized the formalized leadership structure. The discussion centered on cyber diplomacy targets for 2026 and the expansion of defense protocols to include regional coordination hubs.",
+            media: { type: 'image', url: '/logo.png' }
         }
     ],
     gallery: [
