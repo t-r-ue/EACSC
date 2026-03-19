@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  eacsc-portal:
+    build: .
+    ports:
+      - "8080:80"
+    restart: always
+    container_name: eacsc_regional_portal
