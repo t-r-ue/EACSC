@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Handshake, ScanSearch, Network, Radio } from 'lucide-react';
+import { ArrowRight, Briefcase, Share2, GraduationCap } from 'lucide-react';
 
 const fadeUp = {
     initial: { opacity: 0, y: 40 },
@@ -17,24 +17,19 @@ const stagger = (delay) => ({
 
 const pillars = [
     {
-        icon: Handshake,
-        title: 'Cyber Diplomacy',
-        desc: 'Bridging the knowledge gap between policy leaders and the evolving threat landscape. Many regional leaders come from a generation unfamiliar with digital warfare, we translate complexity into actionable governance.'
+        icon: Briefcase,
+        title: 'Business & Networking',
+        desc: 'Creating revenue opportunities and strategic partnerships in cybersecurity. We connect organizations, professionals, and enterprises across East Africa to build a thriving cybersecurity ecosystem that benefits all stakeholders.'
     },
     {
-        icon: ScanSearch,
-        title: 'Misinformation Defense',
-        desc: 'AI-driven disinformation campaigns have disrupted elections and eroded public trust across East Africa. We build detection frameworks and rapid-response protocols to protect democratic processes.'
+        icon: Share2,
+        title: 'Cyber Threat Information Sharing',
+        desc: 'Establishing East Africa as a regional think tank for cyber threat awareness. We facilitate timely, actionable threat information sharing between member states to strengthen collective resilience against evolving cyber risks.'
     },
     {
-        icon: Network,
-        title: 'Regional Integration',
-        desc: 'Siloed national responses leave gaps that threat actors exploit. We architect cross-border intelligence sharing, joint incident response, and harmonized cyber legislation across member states.'
-    },
-    {
-        icon: Radio,
-        title: 'Crisis Preparedness',
-        desc: 'From internet shutdowns during elections to targeted infrastructure attacks, East Africa faces unique digital threats. We develop coordinated contingency frameworks so no nation stands alone.'
+        icon: GraduationCap,
+        title: 'Research & Innovation',
+        desc: 'Partnering with universities and research institutions across the region to advance cybersecurity knowledge. We promote innovation in cyberspace through collaborative research, publications, and knowledge-sharing programs.'
     }
 ];
 
@@ -42,7 +37,7 @@ const milestones = [
     { date: 'Late 2025', title: 'Initial Consultations', desc: 'Cybersecurity leaders across Kenya, Uganda, Rwanda, and Tanzania begin informal discussions on shared regional vulnerabilities.' },
     { date: 'March 2026', title: 'Founding Call', desc: 'First formal consortium meeting. Leadership structure agreed, domain secured, and the name East Africa Cyber Security Consortium (EACSC) is adopted.' },
     { date: 'May 2026', title: 'Inaugural Summit', desc: 'Official launch event bringing together member states, KCSFA partnership formalized, and the regional MOU signed.' },
-    { date: '2026 - Ongoing', title: 'Expansion & Operations', desc: 'Active onboarding of Ethiopia and Somalia, deployment of shared intelligence infrastructure, and first virtual cybersecurity conference.' }
+    { date: '2026 - Ongoing', title: 'Expansion & Operations', desc: 'Active onboarding of Ethiopia and Somalia, deployment of shared threat information infrastructure, and first virtual cybersecurity conference.' }
 ];
 
 const ScrollReveal = ({ children, delay = 0 }) => {
@@ -125,7 +120,7 @@ const AboutPage = () => {
                                 Cybersecurity leaders from Kenya, Uganda, Rwanda, and Tanzania recognized that no single nation could solve this alone. The threats were regional. The response had to be too.
                             </p>
                             <p style={{ fontSize: '1.05rem', color: '#6B7280', lineHeight: 1.8, fontWeight: 500 }}>
-                                In March 2026, the East Africa Cyber Security Consortium was formalized, not as another bureaucratic body, but as a rapid-response coalition. Practitioners and strategists who speak the language of both policy and packets.
+                                In March 2026, the East Africa Cyber Security Consortium was formalized, not as another bureaucratic body, but as a collaborative network. Practitioners and strategists who speak the language of both business and technology.
                             </p>
                         </div>
                     </ScrollReveal>
@@ -140,7 +135,7 @@ const AboutPage = () => {
                             What we do
                         </span>
                         <h2 style={{ fontSize: 'clamp(2rem, 3vw, 2.5rem)', fontWeight: 900, lineHeight: 1.1, color: '#111827', marginBottom: '4rem', maxWidth: '500px' }}>
-                            Four pillars of <span style={{ fontStyle: 'italic', fontWeight: 400 }}>regional defense.</span>
+                            Three pillars of <span style={{ fontStyle: 'italic', fontWeight: 400 }}>regional cybersecurity.</span>
                         </h2>
                     </ScrollReveal>
 
@@ -225,7 +220,7 @@ const AboutPage = () => {
                             Member States
                         </span>
                         <h2 style={{ fontSize: 'clamp(2rem, 3vw, 2.5rem)', fontWeight: 900, lineHeight: 1.1, color: '#111827', marginBottom: '1.5rem' }}>
-                            Four nations. <span style={{ fontStyle: 'italic', fontWeight: 400 }}>One defense perimeter.</span>
+                            Four nations. <span style={{ fontStyle: 'italic', fontWeight: 400 }}>One cybersecurity network.</span>
                         </h2>
                         <p style={{ fontSize: '1.05rem', color: '#6B7280', lineHeight: 1.7, maxWidth: '600px', fontWeight: 500, marginBottom: '3rem' }}>
                             With active plans to onboard Ethiopia and Somalia, the consortium is building toward full East African coverage.
@@ -235,7 +230,7 @@ const AboutPage = () => {
                     <div className="about-states-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.5rem' }}>
                         {[
                             { name: 'Kenya', flag: 'https://flagcdn.com/w320/ke.png', role: 'Founding member · Hosting secretariat' },
-                            { name: 'Uganda', flag: 'https://flagcdn.com/w320/ug.png', role: 'Founding member · Intelligence coordination' },
+                            { name: 'Uganda', flag: 'https://flagcdn.com/w320/ug.png', role: 'Founding member · Threat information coordination' },
                             { name: 'Rwanda', flag: 'https://flagcdn.com/w320/rw.png', role: 'Founding member · Digital governance' },
                             { name: 'Tanzania', flag: 'https://flagcdn.com/w320/tz.png', role: 'Founding member · Regional liaison' }
                         ].map((country, i) => (
@@ -273,7 +268,7 @@ const AboutPage = () => {
             }}>
                 <div style={{ maxWidth: '650px', margin: '0 auto' }}>
                     <span style={{ fontSize: '0.7rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.3em', color: '#EF4444', display: 'block', marginBottom: '2rem' }}>
-                        Join the Coalition
+                        Join the Community
                     </span>
                     <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 900, lineHeight: 1.1, marginBottom: '1.5rem' }}>
                         The next threat <span style={{ fontStyle: 'italic', fontWeight: 400, color: '#EF4444' }}>won't wait.</span>

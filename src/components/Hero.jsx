@@ -8,7 +8,7 @@ const Hero = ({ content }) => {
         badge: "Consortium",
         titlePrimary: "Regional Cybersecurity",
         titleSecondary: "Made, Surgically Precise",
-        description: "The East Africa Cyber Security Consortium (EACSC) bridges regional gaps through unified defense, forensics coordination, and digital diplomacy protocols.",
+        description: "The East Africa Cyber Security Consortium (EACSC) bridges regional gaps through cybersecurity collaboration, threat information sharing, and innovation across East Africa.",
         ctaPrimary: { text: "Learn More", link: "#roadmap" },
         ctaSecondary: { text: "How it Works?", link: "#partners" }
     };
@@ -197,12 +197,12 @@ const Hero = ({ content }) => {
             }}>
                 <div className="hero-bottom-left" style={{ display: 'flex', alignItems: 'center', gap: '3rem' }}>
                     <div style={{ padding: '0.4rem 0.8rem', background: '#000', color: '#fff', fontWeight: 900, borderRadius: '2px', fontSize: '1rem' }}>2026+</div>
-                    <div style={{ fontWeight: 800, color: '#111827', textTransform: 'uppercase', letterSpacing: '0.05em', fontSize: '0.75rem' }}>Unified Regional Defense Hub</div>
+                    <div style={{ fontWeight: 800, color: '#111827', textTransform: 'uppercase', letterSpacing: '0.05em', fontSize: '0.75rem' }}>Regional Cybersecurity Hub</div>
                 </div>
 
                 <div className="hero-bottom-secondary" style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
                     <span style={{ fontWeight: 700, fontSize: '0.7rem', color: '#6B7280', maxWidth: '350px', textAlign: 'right', display: 'block' }}>
-                        Bridging Forensics & Diplomacy across Ethiopia, Somalia, and the EAC.
+                        Bridging Cybersecurity & Innovation across Ethiopia, Somalia, and the EAC.
                     </span>
                     <img src="/logo.png" alt="logo" style={{ height: '32px', mixBlendMode: 'multiply' }} />
                 </div>

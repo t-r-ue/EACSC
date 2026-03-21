@@ -2,8 +2,8 @@ export const siteContent = {
     hero: {
         badge: "Consortium",
         titlePrimary: "Regional Cybersecurity",
-        titleSecondary: "Made, Surgically Precise",
-        description: "The East Africa Cyber Security Consortium (EACSC) bridges regional gaps through unified defense, forensics coordination, and digital diplomacy protocols.",
+        titleSecondary: "A Unified Strategic Front,",
+        description: "The East Africa Cyber Security Consortium (EACSC) bridges regional gaps through cybersecurity collaboration, threat information sharing, and innovation across East Africa.",
         ctaPrimary: { text: "Learn More", link: "https://www.kcsfa.co.ke" },
         ctaSecondary: { text: "How it Works?", link: "#capabilities" }
     },
@@ -13,33 +13,33 @@ export const siteContent = {
             {
                 id: "Q1",
                 title: "Consolidation & Support",
-                desc: "Formalizing founding member protocols and digital gateway architecture to ensure regional baseline compliance.",
-                items: ["Member Formalization", "Gateway Architecture", "Baseline Compliance"]
+                desc: "Formalizing founding member agreements and establishing the digital platform to ensure regional cybersecurity collaboration.",
+                items: ["Member Formalization", "Platform Architecture", "Baseline Standards"]
             },
             {
                 id: "Q2",
                 title: "Strategic Planning",
-                desc: "Coordinating the official summit and leadership integration to calibrate regional forensic standards.",
-                items: ["Launch Event", "Standard Calibration", "Leadership Integration"]
+                desc: "Coordinating the official summit and leadership integration to establish regional cybersecurity benchmarks.",
+                items: ["Launch Event", "Benchmark Calibration", "Leadership Integration"]
             },
             {
                 id: "Q3",
                 title: "Regional Growth",
-                desc: "Scaling member onboarding and diplomatic training with live incident response synchronization.",
-                items: ["Expansion Onboarding", "Diplomacy Training", "Live-Sync Protocols"]
+                desc: "Scaling member onboarding and cybersecurity capacity building with live incident response coordination.",
+                items: ["Expansion Onboarding", "Capacity Building", "Incident Coordination"]
             },
             {
                 id: "Q4",
-                title: "Sovereign Autonomy",
-                desc: "Achieving full regional defense independence through advanced threat neutralization and standardized protocols.",
-                items: ["Infrastructure Audit", "Threat Neutralization", "Protocol Standards"]
+                title: "Sustainable Operations",
+                desc: "Achieving long-term operational maturity through continuous improvement, research partnerships, and standardized best practices.",
+                items: ["Infrastructure Audit", "Threat Mitigation", "Best Practice Standards"]
             }
         ]
     },
     partners: {
         badge: "Our Partners",
-        title: "Regional Security Coalition",
-        description: "The EACSC is powered by the unified commitment of East African organizations, coordinating defense protocols and intelligence sharing for collective regional stability..",
+        title: "Regional Cybersecurity Network",
+        description: "The EACSC is powered by the unified commitment of East African organizations, fostering collaboration and cyber threat information sharing for collective regional resilience.",
         members: [
             { id: "RWA", name: "Rwanda", flag: "/flags/rwanda_waving.png" },
             { id: "KEN", name: "Kenya", flag: "/flags/kenya_waving.png" },
@@ -47,13 +47,13 @@ export const siteContent = {
             { id: "TZA", name: "Tanzania", flag: "/flags/tanzania_waving.png" }
         ]
     },
-    defense: {
+    commitment: {
         badge: "Commitment",
-        title: "Formulated Regional Oversight",
-        description: "The EACSC operates under a formalized multilateral agreement, ensuring high-authority strategic oversight and unified security standards across all member states.",
+        title: "Collaborative Regional Oversight",
+        description: "The EACSC operates under a multilateral agreement, ensuring collaborative oversight, shared cybersecurity standards, and unified best practices across all member states.",
         stats: [
-            { label: "Strategic Focus", value: "Cyber Diplomacy 2026" },
-            { label: "Framework", value: "Digital Diplomacy Protocol" }
+            { label: "Strategic Focus", value: "Cybersecurity Collaboration 2026" },
+            { label: "Framework", value: "Regional Collaboration Framework" }
         ]
     },
     contact: {
@@ -72,7 +72,7 @@ export const siteContent = {
             title: "Consortium Infrastructure Live",
             desc: "Official rollout of the eastafricacyber.org digital infrastructure and secure communication channels.",
             type: "Infrastructure",
-            fullStory: "The East Africa Cyber Security Consortium (EACSC) has successfully deployed its regional coordination infrastructure. This milestone includes the activation of the central domain eastafricacyber.org and the implementation of multi-lateral secure communication protocols. Member states can now utilize the Registry & Inquiries hub for real-time intelligence sharing and technical coordination.",
+            fullStory: "The East Africa Cyber Security Consortium (EACSC) has successfully deployed its regional coordination infrastructure. This milestone includes the activation of the central domain eastafricacyber.org and the implementation of secure communication channels. Member states can now utilize the Registry & Inquiries hub for real-time cyber threat information sharing and technical coordination.",
             media: { type: 'image', url: '/logo.png' }
         },
         {
@@ -81,8 +81,8 @@ export const siteContent = {
             date: "12 March 2026",
             title: "Meeting Summary - Q1 Strategy",
             desc: "Alignment of funding and resource allocation for inaugural member states. Weekly meeting cadence confirmed.",
-            type: "Diplomatic",
-            fullStory: "During the Q1 Strategic summit, regional representatives finalized the formalized leadership structure. The discussion centered on cyber diplomacy targets for 2026 and the expansion of defense protocols to include regional coordination hubs.",
+            type: "Strategic",
+            fullStory: "During the Q1 Strategic summit, regional representatives finalized the leadership structure. The discussion centered on cybersecurity collaboration targets for 2026 and the establishment of regional coordination hubs for cyber threat information sharing.",
             media: { type: 'image', url: '/logo.png' }
         }
     ],

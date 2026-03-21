@@ -25,11 +25,11 @@ const CapabilityCard = ({ title, desc, index }) => (
 
 const Capabilities = ({ content }) => {
     const capabilitiesData = content || {
-        title: "Enforcing Regional Digital Sovereignty.",
+        title: "Building Regional Digital Resilience.",
         items: [
-            { title: "Forensic Analysis", desc: "Advanced technical investigation and incident reconstruction across regional infrastructure." },
-            { title: "Diplomatic Protocol", desc: "Unified policy frameworks for cross-border cyber intelligence sharing." },
-            { title: "Defensive Matrix", desc: "Real-time threat detection and mitigation for critical regional network nodes." },
+            { title: "Incident Analysis", desc: "Technical investigation and incident reconstruction across regional infrastructure." },
+            { title: "Collaboration Framework", desc: "Shared frameworks for cross-border cyber threat information sharing." },
+            { title: "Threat Monitoring", desc: "Real-time threat detection and mitigation for critical regional network nodes." },
             { title: "Resource Hub", desc: "Centralized archive of technical standards and operational best practices." }
         ]
     };

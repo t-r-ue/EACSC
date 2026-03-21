@@ -4,26 +4,26 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 const defaultPhases = [
     {
         phase: 'Phase 01',
-        title: 'Multilateral Formalization',
-        desc: 'Finalizing regional oversight structures and high-authority strategic agreements across East African member states.',
+        title: 'Foundation & Partnerships',
+        desc: 'Establishing regional collaboration structures and strategic agreements across East African member states.',
         img: '/roadmap/phase1.png'
     },
     {
         phase: 'Phase 02',
         title: 'Infrastructure Deployment',
-        desc: 'Deploying secure communication channels and regional coordination hubs for real-time intelligence sharing.',
+        desc: 'Deploying secure communication channels and regional coordination hubs for real-time cyber threat information sharing.',
         img: '/roadmap/phase2.png'
     },
     {
         phase: 'Phase 03',
         title: 'Regional Integration',
-        desc: 'Onboarding member states into unified cyber diplomacy training and incident response synchronization.',
+        desc: 'Onboarding member states into cybersecurity capacity building programs and incident response coordination.',
         img: '/roadmap/phase3.png'
     },
     {
         phase: 'Phase 04',
-        title: 'Sovereign Autonomy',
-        desc: 'Achieving full regional defense independence through advanced threat neutralization and standardized protocols.',
+        title: 'Sustainable Operations',
+        desc: 'Achieving long-term operational maturity through research partnerships, continuous improvement, and standardized best practices.',
         img: '/roadmap/phase4.png'
     }
 ];

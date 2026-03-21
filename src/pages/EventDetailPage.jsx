@@ -132,7 +132,7 @@ const EventDetailPage = ({ content }) => {
 
                         <div style={{ marginTop: '5rem', padding: '2.5rem', border: '1px solid #f3f4f6', backgroundColor: '#fafafa', borderRadius: '8px' }}>
                             <h4 style={{ fontWeight: 900, fontSize: '0.8rem', textTransform: 'uppercase', marginBottom: '1.2rem', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-                                <Shield size={16} color="#EF4444" /> Consortium Protocol
+                                <Shield size={16} color="#EF4444" /> Consortium Notice
                             </h4>
                             <p style={{ fontSize: '0.85rem', color: '#6B7280', lineHeight: 1.6 }}>
                                 Documentation is restricted for professional regional coordination. Access to secure data clusters is reserved for verified partner representatives and consortium members.

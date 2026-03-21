@@ -2,8 +2,8 @@ import React from 'react';
 
 const missionItems = [
     { label: "01", title: "Regional Policy", desc: "Aligning cyber laws across borders." },
-    { label: "02", title: "Misinfo Defense", desc: "Detecting AI-driven disinformation." },
-    { label: "03", title: "Diplomacy Hub", desc: "Closing gaps in regional leadership." },
+    { label: "02", title: "Information Integrity", desc: "Detecting AI-driven disinformation." },
+    { label: "03", title: "Collaboration Hub", desc: "Closing gaps in regional leadership." },
     { label: "04", title: "Expansion", desc: "Ethiopia and Somalia integration." }
 ];
 

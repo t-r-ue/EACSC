@@ -39,7 +39,7 @@ const PartnerCTA = () => {
                     marginBottom: '3rem',
                     fontWeight: 500
                 }}>
-                    Join the East Africa Cyber Security Consortium and be part of the unified regional defense framework. Reach out to explore strategic collaboration opportunities.
+                    Join the East Africa Cyber Security Consortium and be part of the growing regional cybersecurity community. Reach out to explore strategic collaboration opportunities.
                 </p>
 
                 <Link

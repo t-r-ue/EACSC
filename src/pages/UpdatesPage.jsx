@@ -59,7 +59,7 @@ const UpdatesPage = ({ content }) => {
                     <span style={{ color: '#EF4444', fontWeight: 900, textTransform: 'uppercase', fontSize: '0.75rem', letterSpacing: '0.2em' }}>Consortium Newsroom</span>
                     <h1 style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', fontWeight: 900, marginTop: '1.5rem', lineHeight: 0.9, marginBottom: '2rem' }}>
                         Portfolio & <br />
-                        <span style={{ fontWeight: 400, fontStyle: 'italic', color: '#EF4444' }}>Intelligence.</span>
+                        <span style={{ fontWeight: 400, fontStyle: 'italic', color: '#EF4444' }}>Insights.</span>
                     </h1>
                     <p style={{ fontSize: '1.1rem', color: '#9CA3AF', maxWidth: '600px', lineHeight: 1.6, fontWeight: 500 }}>
                         Official archival resource for regional summits and infrastructure coordination efforts within the EACSC.
@@ -74,7 +74,7 @@ const UpdatesPage = ({ content }) => {
                 style={{ display: 'flex', flexDirection: 'row', flexWrap: 'wrap' }}>
                 <div style={{ flex: '1.5', minWidth: '400px', padding: '4rem', borderRight: '1px solid #f3f4f6' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '3.5rem' }}>
-                        <h2 style={{ fontSize: '1.4rem', fontWeight: 900, borderBottom: '2px solid #EF4444', display: 'inline-block', letterSpacing: '-0.02em', margin: 0 }}>Intelligence Feed</h2>
+                        <h2 style={{ fontSize: '1.4rem', fontWeight: 900, borderBottom: '2px solid #EF4444', display: 'inline-block', letterSpacing: '-0.02em', margin: 0 }}>Insights Feed</h2>
                         {totalNewsPages > 1 && (
                             <div style={{ display: 'flex', gap: '0.5rem' }}>
                                 <button onClick={() => setNewsPage(p => Math.max(1, p - 1))} disabled={newsPage === 1} style={{ background: '#fff', border: '1px solid #111', padding: '0.3rem', cursor: newsPage === 1 ? 'not-allowed' : 'pointer', opacity: newsPage === 1 ? 0.3 : 1 }}><ChevronLeft size={16} /></button>

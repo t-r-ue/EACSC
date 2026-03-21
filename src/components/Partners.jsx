@@ -50,8 +50,8 @@ const Partners = ({ content }) => {
                             lineHeight: 1,
                             color: '#111827'
                         }}>
-                            Regional <span style={{ fontStyle: 'italic', fontWeight: 400 }}>Security</span>
-                            <br />Coalition
+                            Regional <span style={{ fontStyle: 'italic', fontWeight: 400 }}>Cybersecurity</span>
+                            <br />Community
                         </h2>
                     </div>
 
@@ -69,7 +69,7 @@ const Partners = ({ content }) => {
                             maxWidth: '450px',
                             fontWeight: 500
                         }}>
-                            {data.description || 'The EACSC is powered by the unified commitment of East African organizations, coordinating defense protocols and intelligence sharing for collective regional stability..'}
+                            {data.description || 'The EACSC is powered by the unified commitment of East African organizations, fostering collaboration and cyber threat information sharing for collective regional resilience.'}
                         </p>
                     </div>
                 </div>

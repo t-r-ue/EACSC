@@ -45,7 +45,7 @@ const Footer = () => {
                         maxWidth: '380px',
                         fontWeight: 500
                     }}>
-                        The East Africa Cyber Security Consortium (EACSC) is a regional body dedicated to unified defense standards and digital security across the East African region.
+                        The East Africa Cyber Security Consortium (EACSC) is a regional body dedicated to cybersecurity collaboration, threat information sharing, and innovation across the East African region.
                     </p>
                 </div>
 
